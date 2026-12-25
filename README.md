@@ -2,10 +2,11 @@
 
 My Java solutions to the [NeetCode 150](https://neetcode.io/practice), organized by pattern. Each file has short notes on the approach and its time and space complexity.
 
-**Progress: 1 / 150**
+**Progress: 2 / 150**
 
 ## Arrays & Hashing
 
 | Problem | Difficulty | Solution | Time | Space |
 |---|---|---|---|---|
 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Java](arrays-and-hashing/ContainsDuplicate.java) | O(n) | O(n) |
+| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Java](arrays-and-hashing/ValidAnagram.java) | O(n + m) | O(1) |
