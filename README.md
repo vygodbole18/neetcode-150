@@ -9,4 +9,4 @@ My Java solutions to the [NeetCode 150](https://neetcode.io/practice), organized
 | Problem | Difficulty | Solution | Time | Space |
 |---|---|---|---|---|
 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Java](arrays-and-hashing/ContainsDuplicate.java) | O(n) | O(n) |
-| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Java](arrays-and-hashing/ValidAnagram.java) | O(n + m) | O(1) |
+| [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [HashMap](arrays-and-hashing/ValidAnagram.java), [Array](arrays-and-hashing/ValidAnagramArray.java) | O(n + m), O(n) | O(1) |
